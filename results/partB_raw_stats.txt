@@ -1,0 +1,30 @@
+players-name sets:
+[('Pluribus', 10000), ('MrBlue', 9121), ('MrOrange', 7512), ('Bill', 6713), ('MrPink', 6055), ('Eddie', 5510), ('MrWhite', 4483), ('MrBlonde', 2560), ('Budd', 2509), ('Joe', 1535), ('MrBrown', 1378), ('Hattori', 1365), ('ORen', 771), ('Gogo', 488)]
+n Pluribus per hand: Counter({1: 10000})
+start stacks: [((10000,), 10000)]
+max finishing stack: 30200  min: 0
+hands w/ fin>10000: 9974
+blinds: [((50, 100, 0, 0, 0, 0), 10000)]
+variants: Counter({'NT': 10000})
+dirs: 92
+
+=== Pluribus profit ===
+raw: mean -70.9 mbb/hand, SE 88.1, one-tailed p(mean>0) = 0.789
+std per hand (mbb): 8815.0  total chips: -70864.0  total BB: -708.64
+hands won/lost/zero: 1691 3118 5191
+zero-sum check (max |sum fin-start|): 0
+sessions: 92, losing sessions: 51, winning: 41, total min/max (BB): -216 / 446
+worst running total (BB): -709.0 at hand 9813 ; final: -709.0
+MrBlue    hands  9121  profit      1501 BB
+MrOrange  hands  7512  profit      -910 BB
+Bill      hands  6713  profit      -231 BB
+MrPink    hands  6055  profit      -162 BB
+Eddie     hands  5510  profit       671 BB
+MrWhite   hands  4483  profit      -332 BB
+MrBlonde  hands  2560  profit      -260 BB
+Budd      hands  2509  profit       720 BB
+Joe       hands  1535  profit      -282 BB
+MrBrown   hands  1378  profit       207 BB
+Hattori   hands  1365  profit        47 BB
+ORen      hands   771  profit        20 BB
+Gogo      hands   488  profit      -279 BB

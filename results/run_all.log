@@ -1,0 +1,38 @@
+E3 mccfr 0 final nashconv 0.0271
+E3 mccfr 1 final nashconv 0.0254
+E3 mccfr 2 final nashconv 0.0232
+E3 mccfr+linear 0 final nashconv 0.0310
+E3 mccfr+linear 1 final nashconv 0.0267
+E3 mccfr+linear 2 final nashconv 0.0255
+E3 mccfr-P (linear+pruning) 0 final nashconv 0.0239
+E3 mccfr-P (linear+pruning) 1 final nashconv 0.0257
+E3 mccfr-P (linear+pruning) 2 final nashconv 0.0273
+E4 C= None 0 nashconv 0.0294 nodes 1.781e+08
+E4 C= None 1 nashconv 0.0342 nodes 1.777e+08
+E4 C= None 2 nashconv 0.0325 nodes 1.782e+08
+E4 C= -30.0 0 nashconv 0.0402 nodes 1.672e+08
+E4 C= -30.0 1 nashconv 0.0476 nodes 1.671e+08
+E4 C= -30.0 2 nashconv 0.0506 nodes 1.672e+08
+E4 C= -100.0 0 nashconv 0.0314 nodes 1.684e+08
+E4 C= -100.0 1 nashconv 0.0349 nodes 1.686e+08
+E4 C= -100.0 2 nashconv 0.0425 nodes 1.683e+08
+E4 C= -300.0 0 nashconv 0.0277 nodes 1.703e+08
+E4 C= -300.0 1 nashconv 0.0271 nodes 1.707e+08
+E4 C= -300.0 2 nashconv 0.0294 nodes 1.709e+08
+E4 C= -1000.0 0 nashconv 0.0253 nodes 1.733e+08
+E4 C= -1000.0 1 nashconv 0.0262 nodes 1.731e+08
+E4 C= -1000.0 2 nashconv 0.0266 nodes 1.723e+08
+E5 ('full-game blueprint', 100, 0.08802417740779833, 0.34913623511628067, 0.18137116623316651, 0.1491238943451076)
+E5 ('full-game blueprint', 1000, 0.013713707294750549, 0.22697160543726946, 0.14354267359434486, 0.06961648318328237)
+E5 ('full-game blueprint', 20000, 0.001835453367672768, 0.5122808598859137, 0.46484141207837903, 0.08024490672853984)
+E5 ('abstracted blueprint', 100, 1.7687502457498643, 1.4562134200575354, 1.5595891134443287, 1.0880640260597203)
+E5 ('abstracted blueprint', 1000, 2.0784788966375354, 1.2006215271591059, 1.1227463701270213, 1.0744738985558753)
+E5 ('abstracted blueprint', 20000, 2.0944048467837555, 1.075200260958075, 1.0741387703421164, 0.9968598974399022)
+E6 done
+E7 ('cfr vs random+random', 30000, np.float64(0.22123333333333334), np.float64(0.011266591836507663), np.float64(0.0))
+E7 ('cfr vs aggressive+aggressive', 30000, np.float64(0.2449), np.float64(0.012501306961908364), np.float64(0.0))
+E7 ('cfr vs passive+passive', 30000, np.float64(0.1752), np.float64(0.008454932378758823), np.float64(0.0))
+E7 ('cfr vs random+aggressive', 30000, np.float64(0.22906666666666667), np.float64(0.012157498281106663), np.float64(0.0))
+E7 ('cfr vs random+passive', 30000, np.float64(0.1662), np.float64(0.00998667550125483), np.float64(0.0))
+E7 ('cfr vs aggressive+passive', 30000, np.float64(0.22363333333333332), np.float64(0.010870765544593671), np.float64(0.0))
+finished ['E3', 'E4', 'E5', 'E6', 'E7']
